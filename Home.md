@@ -5,10 +5,10 @@ Welcome to the JSFDemo wiki!
   A simple Hello World Project based on http://javaonlineguide.net/2015/06/jsf-2-2-hello-world-tutorial-with-example-basic-concepts.html. Fixed a few configuration issues related to project facets version.
 
 ## Requirements:
-  Java 8
-  Maven 3.5
-  Eclipse Oxygen Release 4.7.0.
-  Apache Tomcat V7.0
+  * Java 8
+  * Maven 3.5
+  * Eclipse Oxygen Release 4.7.0.
+  * Apache Tomcat V7.0
 
 ## Steps:
 
