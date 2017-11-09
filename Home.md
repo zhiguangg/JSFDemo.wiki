@@ -6,7 +6,7 @@ Welcome to the JSFDemo wiki!
 
 ## Requirements:
   * Java 8
-  * Maven 3.5
+  * Maven 3.5.2
   * Eclipse Oxygen Release 4.7.0.
   * Apache Tomcat V7.0
 
