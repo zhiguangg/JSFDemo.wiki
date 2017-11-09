@@ -50,5 +50,5 @@ Welcome to the JSFDemo wiki!
     10. Run As-> Run on Server
  
 ## Project Structure:
-  ![](https://user-images.githubusercontent.com/29063915/32628347-8a305984-c563-11e7-9972-74a9658c714d.png)
+https://user-images.githubusercontent.com/29063915/32628466-ff22d00a-c563-11e7-9a08-370654c53690.png
   
