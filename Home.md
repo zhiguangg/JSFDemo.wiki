@@ -26,10 +26,9 @@ Welcome to the JSFDemo wiki!
                 <installed facet="java" version="1.5"/>
                 <installed facet="jst.web" version="2.3"/>
                 <installed facet="wst.jsdt.web" version="1.0"/>
-              </faceted-project>
-Change jst.web version to 3.0 and java version to 1.7 or 1.8 (base on your current using jdk version)
-
-6.4 Change your web.xml file under WEB-INF directory by copying from example , please refer to this article: https://www.mkyong.com/web-development/the-web-xml-deployment-descriptor-examples/
+              </faceted-project>   Change jst.web version to 3.0,java version to 1.7 or 1.8 (your Eclipse version)
+        6.4 Change your web.xml file under WEB-INF directory by copying from example , please refer to this article: 
+             https://www.mkyong.com/web-development/the-web-xml-deployment-descriptor-examples/
         6.5 Go to pom.xml file and paste these lines:
             <build>
                 <finalName>JSFDemo</finalName>
